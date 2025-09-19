@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celebrity Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h2>Celebrity Blog</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#">Articles</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>World of Celebrities</h1>
+    <p>Discover stories, inspirations, and lives of your favorite stars.</p>
+    <button onclick="document.getElementById('home').scrollIntoView({behavior:'smooth'})">
+      Home
+    </button>
+
+    <!-- Floating Images -->
+    <img src="quid img.jpg" alt="Celebrity 1" class="floating-img img1">
+    <img src="iqbal img.jpg" alt="Celebrity 2" class="floating-img img2">
+    <img src="fatima jinnah.jpg" alt="Celebrity 3" class="floating-img img3">
+  </section>
+
+  <!-- Mini Profiles Section -->
+<section class="profiles" id="home">
+  <h2>Celebrity Profiles</h2>
+  <div class="profile-grid">
+
+    <!-- Quaid-e-Azam -->
+    <div class="profile-card">
+      <img src="quaid card img.jpg" alt="Quaid-e-Azam">
+      <div class="profile-content">
+        <h3>Quaid-e-Azam</h3>
+        <p>Founder of Pakistan, admired for his leadership and vision for independence.</p>
+        <a href="quaid.html" class="read-more">Read More →</a>
+      </div>
+    </div>
+
+    <!-- Allama Iqbal -->
+    <div class="profile-card">
+      <img src="iqbal card img.jpg" alt="Allama Iqbal">
+      <div class="profile-content">
+        <h3>Allama Iqbal</h3>
+        <p>Poet of the East, philosopher, and visionary behind the idea of Pakistan.</p>
+        <a href="iqbal.html" class="read-more">Read More →</a>
+      </div>
+    </div>
+
+    <!-- Fatima Jinnah -->
+    <div class="profile-card">
+      <img src="fatima jinnah card image.jpg" alt="Fatima Jinnah">
+      <div class="profile-content">
+        <h3>Fatima Jinnah</h3>
+        <p>Mother of the Nation, remembered for her dedication and political activism.</p>
+        <a href="fatima.html" class="read-more">Read More →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
